@@ -13,40 +13,40 @@ window.AO_PROGRAM = {
     ],
     "phases": {
       "Endurance": [
-        "Cardio",
-        "Core Power*",
-        "Agility",
-        "Strength Endurance",
-        "Tabata*",
+        "Balance & Agility",
+        "Hypertrophy*",
+        "Core",
         "Bodyweight",
-        "Core & Cardio"
+        "Power*",
+        "Cardio",
+        "Endurance"
       ],
       "Hypertrophy": [
-        "Plyometrics*",
-        "Push",
-        "Pull",
         "Speed*",
-        "Hypertrophy",
-        "Isometrics",
-        "Cardio Endurance*"
+        "Upper",
+        "Lower",
+        "Cardio*",
+        "Pull",
+        "Push",
+        "Tabata*"
       ],
       "Power": [
-        "Tabata",
+        "Power",
         "Agility",
-        "Strength Endurance*",
-        "Upper Power",
-        "Lower Power",
-        "Cardio*",
-        "Core Power"
+        "Max Strength*",
+        "Plyometrics",
+        "Core Power",
+        "Endurance*",
+        "Power"
       ],
       "Max Strength": [
-        "Eccentrics",
-        "Tabata*",
+        "Max Strength",
+        "Cardio*",
         "Upper",
-        "CLOSED",
-        "CLOSED",
         "Lower",
-        "Plyometrics*"
+        "Speed*",
+        "Isometrics",
+        "Core Strength"
       ]
     }
   },
@@ -62,39 +62,39 @@ window.AO_PROGRAM = {
     ],
     "phases": {
       "Endurance": [
-        "U Push / L Pull",
         "Full",
+        "U Push / L Pull",
         "U Pull / L Push",
-        "U Push / L Pull",
-        "U Pull / L push",
         "Full",
+        "U Push / L Pull",
+        "U Pull / L Push",
         "Full (Mueller only)"
       ],
       "Hypertrophy": [
-        "U Push / L Pull",
         "U Pull / L Push",
         "Full",
         "U Push / L Pull",
         "U Pull / L Push",
         "Full",
+        "U Push / L Pull",
         "Full (Mueller only)"
       ],
       "Power": [
-        "Full",
-        "U Pull / L Push",
         "U Push / L Pull",
-        "Full",
         "U Pull / L Push",
+        "Full",
         "U Push / L Pull",
+        "U Pull / L Push",
+        "Full",
         "Full (Mueller only)"
       ],
       "Max Strength": [
         "Full",
+        "U Push / L Pull",
         "U Pull / L Push",
+        "Full",
         "U Push / L Pull",
-        "CLOSED",
-        "CLOSED",
-        "U Push / L Pull",
+        "U Pull / L Push",
         "Full (Mueller only)"
       ]
     }
@@ -104,22 +104,22 @@ window.AO_PROGRAM = {
     "week": true,
     "phases": {
       "Endurance": {
-        "strength": "EMOM 12-15 reps",
-        "cond": "50s on / 10s off @ PE 55-60-65-70%"
+        "strength": "EMOM 10-12 reps",
+        "cond": "4 minutes @ PE 55-60-65-70%"
       },
       "Hypertrophy": {
-        "strength": "EMOM 10-12 reps",
-        "cond": "45s on / 15s off @PE (75-85%)"
+        "strength": "EMOM 8-10 reps",
+        "cond": "40s on / 20s off @PE (75-85%)"
       },
       "Power": {
-        "strength": "EMOM 8-10 reps",
-        "cond": "30s on / 30s off @PE (80-90%)"
+        "strength": "EMOM 6-8 reps",
+        "cond": "25s on / 35s off @PE (80-90%)"
       },
       "Max Strength": {
         "strength": "EMOM 4-6 reps",
-        "cond": "20s on / 40s off @PE (80-90%)"
+        "cond": "15s on / 45s off @PE (80-90%)"
       }
     }
   }
 };
-window.AO_PROGRAM_UPDATED = "2026-12-21";
+window.AO_PROGRAM_UPDATED = "2026-12-28";
